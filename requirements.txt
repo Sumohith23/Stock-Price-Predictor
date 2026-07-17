@@ -1,0 +1,1 @@
+pip install yfinance numpy pandas matplotlib rich google-generativeai
